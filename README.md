@@ -1,2 +1,0 @@
-# ExamenDecembre
-Examen inf202
